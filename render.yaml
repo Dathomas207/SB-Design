@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: sarah-bortz-design
+    runtime: static
+    buildCommand: "true"
+    staticPublishPath: ./public
